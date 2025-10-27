@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attendance Percentage</title>
+    <link rel="stylesheet" href="attendence.css">
+  </head>
+  <body>
+    <div class="navbar">
+      <a href="index.html">Home</a>
+      <a href="marks.html">Marks</a>
+      <a href="https://study.com/academy/lesson/calculate-percentages-formula-lesson-quiz.html">About</a>
+    </div>
+    <div class="container">
+      <h1>Attendance Percentage Calculator</h1>
+      <input type="text" id="subject" placeholder="Enter subject name" />
+      <input type="number" id="attended" placeholder="Classes attended" />
+      <input type="number" id="total" placeholder="Total classes" />
+      <button onclick="calculateAttendance()">Calculate</button>
+      <p id="result"></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marks Percentage</title>
+    <link rel="stylesheet" href="marks.css">
+  </head>
+  <body>
+    <div class="navbar">
+      <a href="index.html">Home</a>
+      <a href="attendance.html">Attendance</a>
+      <a href="https://study.com/academy/lesson/calculate-percentages-formula-lesson-quiz.html">About</a>
+    </div>
+    <div class="container">
+      <h1>Marks Percentage Calculator</h1>
+      <div id="subjects-container">
+        <div class="subject">
+          <input
+            type="text"
+            class="subject-name"
+            placeholder="Enter subject name"
+          />
+          <input
+            type="number"
+            class="subject-marks"
+            placeholder="Enter marks obtained"
+          />
+          <input
+            type="number"
+            class="subject-total-marks"
+            placeholder="Enter total marks"
+          />
+        </div>
+      </div>
+      <button onclick="addSubject()">Add Another Subject</button>
+      <button onclick="calculateMarks()">Calculate</button>
+      <div id="results"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
